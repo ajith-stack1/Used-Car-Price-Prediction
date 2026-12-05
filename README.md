@@ -65,3 +65,7 @@ Ajith
 Try the application here:
 
 [Used Car Price Prediction](https://used-car-price-prediction-qkxkzt42m9cvae9jmc76wu.streamlit.app/)
+
+![Application Interface](screenshot1.png-1.png)
+![Car Details](screenshot2.png.png)
+![alt text](screenshot3.png.png)
